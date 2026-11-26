@@ -26,7 +26,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: macos-26
     env:
       HAS_CERTIFICATES: ${{ secrets.CERTIFICATES_P12 != '' }}
       HAS_NOTARY: ${{ secrets.NOTARY_KEY != '' && secrets.NOTARY_KEY_ID != '' && secrets.NOTARY_ISSUER_ID != '' }}
